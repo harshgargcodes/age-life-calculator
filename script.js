@@ -13,5 +13,6 @@ function getAge(){
     result.textContent = `Age is ${age} and day is ${weekdays[birthday]}`;
     console.log(age)
 }
+button.addEventListener('click', getAge);
 
 
